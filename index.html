@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akhmad Furqon Al Farid | Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+              serif: ['"Playfair Display"', "serif"],
+            },
+            colors: {
+              brand: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                300: "#93c5fd",
+                500: "#3b82f6", // Primary Blue
+                600: "#2563eb", // Hover Blue
+                900: "#1e3a8a", // Dark Blue
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden"
+  >
+    <nav class="fixed w-full top-0 z-50 glass-card transition-all duration-300">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a href="#" class="font-serif text-2xl font-semibold text-slate-900"
+          >Akhmad Furqon Al Farid</a
+        >
+        <div class="hidden md:flex gap-8">
+          <a href="#about" class="hover:text-brand-600 transition-colors"
+            >Tentang</a
+          >
+          <a href="#skills" class="hover:text-brand-600 transition-colors"
+            >Keahlian</a
+          >
+          <a href="#works" class="hover:text-brand-600 transition-colors"
+            >Portofolio</a
+          >
+        </div>
+        <a
+          href="#contact"
+          class="bg-slate-900 text-white px-6 py-2 rounded-full hover:bg-brand-600 transition-colors"
+        >
+          Hubungi Saya
+        </a>
+      </div>
+    </nav>
+
+    <section
+      class="relative min-h-screen flex items-center pt-20 overflow-hidden"
+    >
+      <div class="absolute inset-0 gradient-bg scale-150 opacity-80"></div>
+      <div
+        class="absolute top-20 right-20 w-64 h-64 bg-brand-300 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"
+      ></div>
+      <div
+        class="absolute bottom-20 left-20 w-72 h-72 bg-brand-100 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse"
+      ></div>
+
+      <div
+        class="relative z-10 max-w-7xl mx-auto px-6 w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12"
+      >
+        <div
+          class="w-full md:w-1/2 text-center md:text-left"
+          data-aos="fade-right"
+          data-aos-duration="1000"
+        >
+          <div
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white shadow-sm border border-brand-100 text-sm font-medium text-brand-600 mb-8"
+          >
+            <span class="w-2 h-2 rounded-full bg-green-500 animate-ping"></span>
+            Tersedia untuk Magang / Kesempatan Baru
+          </div>
+
+          <h1
+            class="text-5xl md:text-7xl font-medium text-slate-900 leading-tight mb-4"
+          >
+            Hi I'm <span class="font-semibold">Akhmad Furqon Al Farid</span><br />
+            <span class="font-serif italic text-brand-500"
+              >Software Developer</span
+            >
+          </h1>
+
+          <p class="mt-6 text-lg text-slate-600 max-w-xl mx-auto md:mx-0">
+            Mahasiswa Teknik Informatika yang bersemangat dalam menciptakan
+            pengalaman digital yang intuitif dan fungsional, memadukan keahlian
+            Frontend & Backend.
+          </p>
+
+          <div
+            class="mt-10 flex flex-wrap justify-center md:justify-start gap-4"
+          >
+            <div class="flex -space-x-3">
+              <div
+                class="w-12 h-12 rounded-full bg-white shadow-md border-2 border-slate-50 flex items-center justify-center relative z-30 overflow-hidden hover:-translate-y-1 transition-transform cursor-pointer"
+                title="Laravel"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+                  alt="Laravel"
+                  class="w-6 h-6"
+                />
+              </div>
+              <div
+                class="w-12 h-12 rounded-full bg-white shadow-md border-2 border-slate-50 flex items-center justify-center relative z-20 overflow-hidden hover:-translate-y-1 transition-transform cursor-pointer"
+                title="Python"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                  alt="Python"
+                  class="w-6 h-6"
+                />
+              </div>
+              <div
+                class="w-12 h-12 rounded-full bg-white shadow-md border-2 border-slate-50 flex items-center justify-center relative z-10 overflow-hidden hover:-translate-y-1 transition-transform cursor-pointer"
+                title="JavaScript"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                  alt="JavaScript"
+                  class="w-6 h-6"
+                />
+              </div>
+            </div>
+            <div class="flex items-center text-sm text-slate-500 ml-4">
+              Menguasai berbagai <br />
+              teknologi modern
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="w-full md:w-1/2 flex justify-center md:justify-end"
+          data-aos="fade-left"
+          data-aos-duration="1000"
+          data-aos-delay="200"
+        >
+          <div
+            class="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-white shadow-2xl bg-brand-100"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+              alt="Foto Akhmad Furqon"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <span
+            class="text-brand-600 text-sm font-semibold tracking-wider uppercase"
+            >Latar Belakang</span
+          >
+          <h2 class="text-3xl md:text-4xl font-serif font-semibold mt-2">
+            Pendidikan & Pengalaman
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="glass-card p-8 rounded-3xl shadow-sm hover:shadow-xl transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="text-4xl font-serif text-brand-300 mb-4">01</div>
+            <h3 class="text-xl font-semibold mb-2">Pendidikan</h3>
+            <p class="text-slate-600 text-sm">
+              S1 Teknik Informatika (Semester 5) di Universitas Negeri Surabaya.
+              Fokus pada pengembangan web dan fundamental pemrograman.
+            </p>
+          </div>
+          <div
+            class="glass-card p-8 rounded-3xl shadow-sm hover:shadow-xl transition-shadow transform md:-translate-y-8"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="text-4xl font-serif text-brand-300 mb-4">02</div>
+            <h3 class="text-xl font-semibold mb-2">Pelatihan</h3>
+            <p class="text-slate-600 text-sm">
+              Aktif mengikuti *bootcamp* dan pelatihan seperti Web Developer
+              Series (Frontend) dan UI-UX Research and Design untuk terus
+              memperbarui ilmu.
+            </p>
+          </div>
+          <div
+            class="glass-card p-8 rounded-3xl shadow-sm hover:shadow-xl transition-shadow"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="text-4xl font-serif text-brand-300 mb-4">03</div>
+            <h3 class="text-xl font-semibold mb-2">Organisasi</h3>
+            <p class="text-slate-600 text-sm">
+              Berpengalaman dalam divisi logistik dan divisi prestasi, melatih
+              kerja sama tim, komunikasi, dan manajemen waktu yang solid.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-slate-50 relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <span
+            class="text-brand-600 text-sm font-semibold tracking-wider uppercase"
+            >Keahlian</span
+          >
+          <h2 class="text-3xl md:text-4xl font-serif font-semibold mt-2">
+            Tech Stack & Kompetensi
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <h3
+              class="text-xl font-semibold mb-6 flex items-center gap-2 text-slate-950"
+            >
+              <svg
+                class="w-5 h-5 text-brand-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                ></path>
+              </svg>
+              Technical Skills
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Laravel</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >HTML & CSS</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >JavaScript</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Python</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >C++</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <h3
+              class="text-xl font-semibold mb-6 flex items-center gap-2 text-slate-950"
+            >
+              <svg
+                class="w-5 h-5 text-brand-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                ></path>
+              </svg>
+              Soft Skills
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Effective Communication</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Time Management</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Critical Thinking</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Teamwork</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <h3
+              class="text-xl font-semibold mb-6 flex items-center gap-2 text-slate-950"
+            >
+              <svg
+                class="w-5 h-5 text-brand-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 4h10a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3z"
+                ></path>
+              </svg>
+              Tools & Software
+            </h3>
+            <div class="flex flex-wrap gap-3">
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >VS Code</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Git</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Canva</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >Word & Excel</span
+              >
+              <span
+                class="px-4 py-2 bg-slate-50 text-slate-700 text-sm font-medium rounded-2xl border border-slate-100"
+                >PowerPoint</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="py-24 bg-brand-50/50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <span
+            class="text-brand-600 text-sm font-semibold tracking-wider uppercase"
+            >Proyek Saya</span
+          >
+          <h2 class="text-3xl md:text-4xl font-serif font-semibold mt-2">
+            Karya Terpilih
+          </h2>
+          <p class="text-slate-500 mt-4 max-w-xl mx-auto">
+            Ruang pameran untuk proyek-proyek pengembangan web yang sedang dan
+            akan saya kerjakan ke depannya.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <div
+            class="bg-white p-4 rounded-3xl shadow-sm group cursor-pointer border border-slate-100"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div
+              class="w-full h-64 bg-slate-50 rounded-2xl mb-6 flex items-center justify-center overflow-hidden relative"
+            >
+              <div
+                class="absolute inset-0 bg-gradient-to-tr from-brand-100 to-slate-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+              ></div>
+              <span
+                class="text-slate-400 font-medium z-10 flex flex-col items-center gap-2"
+              >
+                <svg
+                  class="w-8 h-8 text-brand-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  ></path>
+                </svg>
+                Segera Hadir
+              </span>
+            </div>
+            <div class="px-2">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-slate-900">
+                  Proyek Web Laravel
+                </h3>
+                <span
+                  class="text-xs font-medium bg-brand-50 text-brand-600 px-3 py-1 rounded-full"
+                  >Fullstack</span
+                >
+              </div>
+              <p class="text-slate-500 text-sm">
+                Deskripsi proyek akan diperbarui setelah proyek selesai
+                dikerjakan.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-4 rounded-3xl shadow-sm group cursor-pointer border border-slate-100"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div
+              class="w-full h-64 bg-slate-50 rounded-2xl mb-6 flex items-center justify-center overflow-hidden relative"
+            >
+              <div
+                class="absolute inset-0 bg-gradient-to-tr from-brand-100 to-slate-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+              ></div>
+              <span
+                class="text-slate-400 font-medium z-10 flex flex-col items-center gap-2"
+              >
+                <svg
+                  class="w-8 h-8 text-brand-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                  ></path>
+                </svg>
+                Segera Hadir
+              </span>
+            </div>
+            <div class="px-2">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-semibold text-slate-900">
+                  Eksplorasi UI/UX Frontend
+                </h3>
+                <span
+                  class="text-xs font-medium bg-brand-50 text-brand-600 px-3 py-1 rounded-full"
+                  >Frontend</span
+                >
+              </div>
+              <p class="text-slate-500 text-sm">
+                Deskripsi proyek akan diperbarui setelah proyek selesai
+                dikerjakan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="bg-slate-900 text-white py-16">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-serif mb-6">Mari Berkolaborasi!</h2>
+        <p class="text-slate-400 mb-8 max-w-md mx-auto">
+          Tertarik untuk bekerja sama atau ingin mendiskusikan peluang magang?
+          Jangan ragu untuk menghubungi saya.
+        </p>
+
+        <div class="flex flex-col md:flex-row justify-center gap-4 mb-12">
+          <a
+            href="mailto:alfurqon1506@gmail.com"
+            class="px-6 py-3 bg-white text-slate-900 rounded-full font-medium hover:bg-brand-500 hover:text-white transition-colors"
+          >
+            alfurqon1506@gmail.com
+          </a>
+          <a
+            href="https://linkedin.com/in/akhmadfurqon"
+            target="_blank"
+            class="px-6 py-3 border border-slate-700 rounded-full font-medium hover:border-brand-500 hover:text-brand-5 transition-colors"
+          >
+            LinkedIn Profile
+          </a>
+        </div>
+
+        <div class="border-t border-slate-800 pt-8 text-sm text-slate-500">
+          <p>&copy; 2024 Akhmad Furqon Al Farid. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

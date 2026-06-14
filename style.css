@@ -1,0 +1,15 @@
+/* Custom CSS Properties & Utilities */
+
+/* Efek Latar Belakang Gradasi Biru Halus */
+.gradient-bg {
+    /* Menggunakan warna biru muda (berbasis hex #3b82f6) */
+    background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.15) 0%, rgba(239, 246, 255, 0) 60%);
+}
+
+/* Efek Glassmorphism Modern */
+.glass-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
