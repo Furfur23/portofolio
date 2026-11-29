@@ -45,7 +45,7 @@ function renderProjects() {
   }
 
   grid.innerHTML = PROJECTS_DATA.map((project, index) => {
-    const delay = (index % 2) * 100 + 100;
+    const delay = 100;
     const techBadges = project.techStack
       .map(
         (tech) =>
@@ -67,7 +67,7 @@ function renderProjects() {
           <source src="${project.videoSrc}" type="video/mp4" />
           ${
             project.posterSrc
-              ? `<img src="${project.posterSrc}" alt="Tangkapan layar ${project.title}" loading="lazy" />`
+              ? `<img src="${project.posterSrc}" alt="Tangkapan layar ${project.title}"  />`
               : ""
           }
         </video>
@@ -76,7 +76,7 @@ function renderProjects() {
         <img
           src="${project.posterSrc}"
           alt="Tangkapan layar ${project.title}"
-          loading="lazy"
+          
         />
       `;
 
@@ -194,3 +194,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
