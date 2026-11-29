@@ -19,15 +19,15 @@ const PROJECTS_DATA = [
   {
     id: "satujarak",
     title: "SatuJarak",
-    subtitle: "Portal Layanan Desa Jarak · Team Project",
+    subtitle: "Portal Layanan Desa Jarak · Project Manager & Contributor",
     category: "Team Project",
     description:
-      "Dikembangkan secara kolaboratif dalam tim sebagai portal terpadu layanan publik dan potensi Desa Jarak (Kabupaten Kediri). Berkontribusi pada pengembangan antarmuka pengguna, alur pengajuan layanan daring, serta dashboard manajemen admin.",
+      "Portal terpadu layanan publik dan potensi Desa Jarak (Kabupaten Kediri). Berperan sebagai Project Manager yang mengelola pembagian tugas melalui GitHub Issues/Projects, serta berkontribusi merapikan antarmuka pengguna, responsivitas tampilan admin, dan penyempurnaan alur fitur.",
     techStack: ["Laravel", "Tailwind CSS", "Supabase", "JavaScript"],
     videoSrc: "",
     posterSrc: "assets/projects/satujarak-poster.png",
     liveUrl: "https://satujarak.vercel.app/",
-    repoUrl: "",
+    repoUrl: "https://github.com/Furfur23/SatuJarak",
   },
 ];
 
