@@ -115,8 +115,7 @@ function renderProjects() {
     return `
       <article
         class="project-card bg-white p-5 md:p-6 rounded-3xl shadow-sm hover:shadow-xl border border-slate-100 flex flex-col justify-between"
-        data-aos="zoom-in"
-        data-aos-delay="${delay}"
+        
       >
         <div>
           <div class="project-media-wrapper mb-6 border border-slate-200/70">
@@ -194,4 +193,5 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
 
