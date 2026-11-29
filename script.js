@@ -6,7 +6,7 @@ const PROJECTS_DATA = [
   {
     id: "media-hub-downloader",
     title: "MediaHub",
-    subtitle: "media-hub-downloader",
+    subtitle: "media-hub-downloader · Solo Project",
     category: "Web App",
     description:
       "Aplikasi web pengunduh media lintas platform untuk TikTok, Instagram, dan Threads dengan antarmuka bersih, deteksi tautan otomatis, dan dukungan pratinjau cepat tanpa perlu login.",
@@ -19,15 +19,15 @@ const PROJECTS_DATA = [
   {
     id: "satujarak",
     title: "SatuJarak",
-    subtitle: "Portal Layanan & Informasi Desa Jarak",
-    category: "Fullstack Web",
+    subtitle: "Portal Layanan Desa Jarak · Team Project",
+    category: "Team Project",
     description:
-      "Portal terpadu layanan publik dan potensi Desa Jarak (Kabupaten Kediri) yang memudahkan warga mencari direktori layanan, mengajukan administrasi secara daring, serta mengelola data pengajuan melalui dashboard admin.",
+      "Dikembangkan secara kolaboratif dalam tim sebagai portal terpadu layanan publik dan potensi Desa Jarak (Kabupaten Kediri). Berkontribusi pada pengembangan antarmuka pengguna, alur pengajuan layanan daring, serta dashboard manajemen admin.",
     techStack: ["Laravel", "Tailwind CSS", "Supabase", "JavaScript"],
     videoSrc: "",
     posterSrc: "assets/projects/satujarak-poster.png",
     liveUrl: "https://satujarak.vercel.app/",
-    repoUrl: "https://github.com/Furfur23/SatuJarak",
+    repoUrl: "",
   },
 ];
 
