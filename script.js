@@ -1,7 +1,6 @@
 ﻿/**
  * Daftar proyek terpilih yang sudah selesai.
- * Untuk menambah proyek baru (mis. SatuJarak, Portal Internal Manajemen Rayon, MotoCare),
- * cukup tambahkan objek baru ke dalam array PROJECTS_DATA di bawah ini.
+ * Untuk menambah proyek baru, cukup tambahkan objek baru ke dalam array PROJECTS_DATA di bawah ini.
  */
 const PROJECTS_DATA = [
   {
@@ -16,6 +15,19 @@ const PROJECTS_DATA = [
     posterSrc: "assets/projects/mediahub-poster.webp",
     liveUrl: "https://media-hub-downloader-three.vercel.app/",
     repoUrl: "https://github.com/Furfur23/media-hub-downloader",
+  },
+  {
+    id: "satujarak",
+    title: "SatuJarak",
+    subtitle: "Portal Layanan & Informasi Desa Jarak",
+    category: "Fullstack Web",
+    description:
+      "Portal terpadu layanan publik dan potensi Desa Jarak (Kabupaten Kediri) yang memudahkan warga mencari direktori layanan, mengajukan administrasi secara daring, serta mengelola data pengajuan melalui dashboard admin.",
+    techStack: ["Laravel", "Tailwind CSS", "Supabase", "JavaScript"],
+    videoSrc: "",
+    posterSrc: "assets/projects/satujarak-poster.png",
+    liveUrl: "https://satujarak.vercel.app/",
+    repoUrl: "https://github.com/Furfur23/SatuJarak",
   },
 ];
 
@@ -182,4 +194,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
-
