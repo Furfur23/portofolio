@@ -14,7 +14,7 @@ const PROJECTS_DATA = [
     techStack: ["Next.js", "TypeScript", "Tailwind CSS"],
     videoSrc: "",
     posterSrc: "assets/projects/mediahub-poster.webp",
-    liveUrl: "https://media-hub-downloader.vercel.app/",
+    liveUrl: "https://media-hub-downloader-three.vercel.app/",
     repoUrl: "https://github.com/Furfur23/media-hub-downloader",
   },
 ];
@@ -182,3 +182,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
